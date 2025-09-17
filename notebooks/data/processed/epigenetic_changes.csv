@@ -1,0 +1,45 @@
+pmid,type,type_raw,target,tissue,tissue_raw,description,metric,p_value,method
+31655976,methylation,methylation,PDK4 (CpG site 6),blood,blood,'increased' methylation,,0.01,methylation-specific PCR
+36138280,DNA_methylation,DNA_methylation,global,neurons,neurons,increased,,0.01,qPCR
+36039894,methylation,methylation,Pax3,pancreas,pancreas,hypermethylated,,,unknown
+40716745,methylation,methylation,"IFITM1, ISG15-classical interferon-responsive genes",endothelial cells,endothelial cells,hypermethylated,,0.01,qPCR
+40716745,methylation,methylation,"CXCL9, CXCL10",endothelial cells,endothelial cells,decreased,,,qPCR
+29679259,methylation,methylation,mtDNA D-loop,retina,retina,hypermethylated,,,5-aza-2'-deoxycytidine or Dnmt1-siRNA
+38453938,methylation,methylation,GPER,gastrointestinal smooth muscles,gastrointestinal smooth muscles,hypermethylated,,0.01,qPCR
+38453938,histone_modification,histone_modification,GPER promoter,gastrointestinal smooth muscles,gastrointestinal smooth muscles,reduced enrichment of H3K4me3 and H3K27ac marks,,,Unknown
+34092241,DNA_methylation,DNA_methylation,unspecified,pancreas,pancreas,hypermethylated,,0.01,reduced representation bisulfite sequencing
+29801514,methylation,methylation,Pdx1,pancreas,pancreas,hypermethylated,,,methylome sequencing
+29801514,methylation,methylation,Fyn,,,hypomethylated,,,reduced representation bisulfite sequencing
+30522793,methylation,methylation,Agap2,pancreas,pancreas,hypermethylated,,0.01,BSP
+30759346,methylation,methylation,Ucp1,brown adipose tissue,brown adipose tissue,hypermethylated,,0.01,qPCR
+30759346,methylation,methylation,Cox5b,brown adipose tissue,brown adipose tissue,hypermethylated,,0.01,qPCR
+30759346,methylation,methylation,Elovl3,brown adipose tissue,brown adipose tissue,hypermethylated,,0.01,qPCR
+22447856,methylation,methylation,Igf2,pancreas,pancreas,hypermethylated,,0.01,unknown
+22447856,methylation,methylation,H19,pancreas,pancreas,hypermethylated,,0.01,unknown
+25818200,methylation,methylation,IAP (intracisternal A particle),liver,liver,hypermethylated,,0.003,unknown
+22403242,histone_modification,histone_modification,H3K4,vascular endothelial cells,vascular endothelial cells,hypermethylated,,0.01,chromatin fractionation for mono-methylation of lysine 4 on histone H3
+34480538,histone_modification,histone_modification,Dpp-4 promoter,mouse,mouse,hyperacetylated,,,not specified
+38159883,methylation,methylation,hypothalamus,,,Hypermethylation of genes involved in inflammation and type 2 diabetes,,,whole genome methylation sequencing
+38159883,miRNA,miRNA,hypothalamus,,,Differentially expressed miRNA,,,mRNA and miRNA sequencing
+24717514,methylation,methylation,Nnmt,white adipose tissue,white adipose tissue,hypermethylated,,,DNA array analyses
+40373797,DNA_methylation,DNA_methylation,DNMT genes,brain,brain,hypermethylated,,0.01,RNA-sequencing
+27184529,miRNA,miRNA,miR-449a,muscle,skeletal muscle,downregulated,,,HDAC inhibition using suberoylanilide hydroxamic acid (SAHA)
+39922487,histone_modification,histone_modification,H3,liver,liver,'increased' methylation at H3R17 and H3R26,,0.01,biochemical and biophysical assays
+37429525,methylation,methylation,HAMP,liver,liver,hypermethylated,,0.01,qPCR
+38788910,methylation,methylation,Fasn,inguinal white adipose tissue (iWAT),inguinal white adipose tissue (iWAT),decreased methylation levels,,,not specified
+28368536,histone_modification,histone_modification,H3 lysine 27,cardiomyocytes,cardiomyocytes,hypermethylated,,,chromatin immunoprecipitation
+28368536,histone_modification,histone_modification,H3 lysine 9,cardiomyocytes,cardiomyocytes,reduced acetylation,,,chromatin immunoprecipitation
+28368536,miRNA,miRNA,CREM,cardiomyocytes,cardiomyocytes,increased expression,,,gene expression analysis
+28368536,miRNA,miRNA,NEXN,cardiomyocytes,cardiomyocytes,increased expression,,,gene expression analysis
+28368536,miRNA,miRNA,ADRA2,cardiomyocytes,cardiomyocytes,increased expression,,,gene expression analysis
+20067909,histone_modification,histone_modification,H3K9,kidney,kidney,increased acetylation,,,western blotting
+20067909,histone_modification,histone_modification,H3K23,kidney,kidney,increased acetylation,,,western blotting
+20067909,histone_modification,histone_modification,H3K4,kidney,kidney,increased dimethylation,,,western blotting
+20067909,histone_modification,histone_modification,H3 phosphorylation at serine 10,kidney,kidney,increased phosphorylation,,,western blotting
+20075197,histone_modification,histone_modification,histone H3,heart,heart,"increased acetylation (K23 and 9), phosphorylation (Ser 10), dimethylation (K4), reduced dimethylation of (K9)",,,Western blotting
+38591127,histone_modification,histone_modification,H3K27,hepatocytes,hepatocytes,'increased' H3K27 acetylation,,,not provided
+38396669,mRNA_modification,mRNA_modification,N6-Methyladenosine (m<sup>6</sup>A),hippocampus,hippocampus,hypermethylated,,,mRNA sequencing and methylated RNA immunoprecipitation with next-generation sequencing
+37781923,m6A_demethylation,m6A_demethylation,FTO,endothelial cells,endothelial cells,reduced the global level of m6A in hyperglycemia,,,not specified
+37781923,miRNA,miRNA,Tnip1,endothelial cells,endothelial cells,"erased m6A methylation of TNIP1, resulting in decreased expression",,,Luciferase activity assays and RNA pull-down
+23627894,histone_modification,histone_modification,insulin gene,islets of Langerhans,islets of Langerhans,hyperacetylated,,,not specified
+23627894,methylation,methylation,insulin gene,islets of Langerhans,islets of Langerhans,less methylated,,,not specified
