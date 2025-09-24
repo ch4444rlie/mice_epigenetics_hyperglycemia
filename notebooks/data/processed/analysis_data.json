@@ -1,0 +1,917 @@
+[
+  {
+    "pmid": "31655976",
+    "pmcid": null,
+    "treatment_details": "STZ injection, unknown dose",
+    "induction_method": "STZ",
+    "epigenetic_changes": [],
+    "primary_association_summary": "Aberrant PDK4 Promoter Methylation Preceding Hyperglycemia in a Mouse Model",
+    "data_extraction_confidence": "high",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n{\n\"pmid\": \"31655976\",\n\"data\": [\n{\n\"type\": \"methylation\",\n\"target\": \"PDK4 promoter\",\n\"tissue\": \"blood\",\n\"description\": \"hypermethylation on CpG site 6\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"bisulfite treatment and methylation-specific PCR\"\n},\n{\n\"type\": \"methylation\",\n\"target\": \"PDK4 promoter\",\n\"tissue\": \"muscle\",\n\"description\": \"no significant difference in methylation level between STZ-treated mice and control group\"\n}\n],\n\"primary_association_summary\": \"Aberrant PDK4 Promoter Methylation Preceding Hyperglycemia in a Mouse Model\",\n\"data_extraction_confidence\": \"high\",\n\"induction_method\": \"STZ\",\n\"treatment_details\": \"STZ injection, unknown dose\"\n}",
+    "quantitative_data_available": false,
+    "control_group_present": true,
+    "original_score": 1.5499999999999998,
+    "processing_timestamp": "2025-09-24T10:03:16.554263"
+  },
+  {
+    "pmid": "36138280",
+    "pmcid": null,
+    "treatment_details": "Unknown",
+    "induction_method": "Unknown",
+    "epigenetic_changes": [],
+    "primary_association_summary": "Epigenetic dysregulation and hyper-methylation in the hippocampus of diabetic mice model linked to diabetes-induced neuroepigenetic changes.",
+    "data_extraction_confidence": "medium",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n{\n\"pmid\": \"36138280\",\n\"data\": [\n{\n\"type\": \"methylation\",\n\"target\": null,\n\"tissue\": \"brain\",\n\"description\": \"increased global DNA methylation\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"bisulfite sequencing\"\n},\n{\n\"type\": \"methylation\",\n\"target\": null,\n\"tissue\": \"neurons\",\n\"description\": \"hyper-methylated\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"DNMT inhibitor\"\n}\n],\n\"primary_association_summary\": \"Epigenetic dysregulation and hyper-methylation in the hippocampus of diabetic mice model linked to diabetes-induced neuroepigenetic changes.\",\n\"data_extraction_confidence\": \"medium\",\n\"secondary_objective\": {\n\"induction_method\": \"STZ\",\n\"treatment_details\": null\n}\n}",
+    "quantitative_data_available": false,
+    "control_group_present": true,
+    "original_score": 1.45,
+    "processing_timestamp": "2025-09-24T10:03:20.652603"
+  },
+  {
+    "pmid": "36657536",
+    "pmcid": null,
+    "treatment_details": "high-fat diet-induced diabetic mice",
+    "induction_method": "HFD",
+    "epigenetic_changes": [
+      {
+        "type": "methylation",
+        "target": null,
+        "tissue": "brain",
+        "description": "demethylation",
+        "metric": null,
+        "p_value": null,
+        "method": "TET2-dependent DNA demethylation"
+      }
+    ],
+    "primary_association_summary": "DP prevents neuronal apoptosis by regulating TET2 function through improving phosphorylate AMPK and mitochondrial function, thus remodeling DNA epigenetics profile of mice brain.",
+    "data_extraction_confidence": "high",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n```\n{\n  \"pmid\": \"36657536\",\n  \"primary_association_summary\": \"DP prevents neuronal apoptosis by regulating TET2 function through improving phosphorylate AMPK and mitochondrial function, thus remodeling DNA epigenetics profile of mice brain.\",\n  \"data_extraction_confidence\": \"high\",\n  \"epigenetic_changes\": [\n    {\n      \"type\": \"methylation\",\n      \"target\": null,\n      \"tissue\": \"brain\",\n      \"description\": \"demethylation\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"TET2-dependent DNA demethylation\"\n    }\n  ],\n  \"induction_method\": \"HFD\",\n  \"treatment_details\": \"high-fat diet-induced diabetic mice\"\n}\n```\n\nNote that I did not extract any specific epigenetic changes linked to hyperglycemia as the paper does not provide such information. The primary objective of the study is to investigate whether Dendrobium officinale polysaccharide (DP) can prevent neuronal apoptosis by regulating TET2 function, rather than identifying epigenetic changes linked to hyperglycemia.",
+    "quantitative_data_available": false,
+    "control_group_present": true,
+    "original_score": 1.2999999999999998,
+    "processing_timestamp": "2025-09-24T10:03:25.455111"
+  },
+  {
+    "pmid": "36039894",
+    "pmcid": null,
+    "treatment_details": "Unknown",
+    "induction_method": "Unknown",
+    "epigenetic_changes": [
+      {
+        "type": "methylation",
+        "target": "Pax3",
+        "tissue": null,
+        "description": "hypermethylation",
+        "metric": null,
+        "p_value": null,
+        "method": "bisulfite sequencing"
+      }
+    ],
+    "primary_association_summary": "Combination of folic acid and n-3 polyunsaturated fatty acids attenuates diabetes-induced hypermethylation of Pax3.",
+    "data_extraction_confidence": "medium",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n{\n\"pmid\": \"36039894\",\n\"primary_association_summary\": \"Combination of folic acid and n-3 polyunsaturated fatty acids attenuates diabetes-induced hypermethylation of Pax3.\",\n\"data_extraction_confidence\": \"medium\",\n\"epigenetic_changes\": [\n{\n\"type\": \"methylation\",\n\"target\": \"Pax3\",\n\"tissue\": null,\n\"description\": \"hypermethylation\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"bisulfite sequencing\"\n}\n]\n}",
+    "quantitative_data_available": false,
+    "control_group_present": true,
+    "original_score": 1.2999999999999998,
+    "processing_timestamp": "2025-09-24T10:03:28.651096"
+  },
+  {
+    "pmid": "37598859",
+    "pmcid": null,
+    "treatment_details": "STZ injection, unknown dose/kg",
+    "induction_method": "STZ",
+    "epigenetic_changes": [
+      {
+        "type": "histone_modification",
+        "target": "H3K9/14 and H4K12",
+        "tissue": "cortex and hippocampus",
+        "description": "reduced acetylation",
+        "metric": null,
+        "p_value": null,
+        "method": "histone profiling"
+      },
+      {
+        "type": "histone_modification",
+        "target": "HDAC 2, HDAC 3",
+        "tissue": "brain regions",
+        "description": "increased expression",
+        "metric": null,
+        "p_value": null,
+        "method": "protein and mRNA expression"
+      }
+    ],
+    "primary_association_summary": "Disruption of histone acetylation homeostasis triggers cognitive dysfunction in experimental diabetes.",
+    "data_extraction_confidence": "high",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n```\n{\n  \"pmid\": \"37598859\",\n  \"primary_association_summary\": \"Disruption of histone acetylation homeostasis triggers cognitive dysfunction in experimental diabetes.\",\n  \"data_extraction_confidence\": \"high\",\n  \"epigenetic_changes\": [\n    {\n      \"type\": \"histone_modification\",\n      \"target\": \"H3K9/14 and H4K12\",\n      \"tissue\": \"cortex and hippocampus\",\n      \"description\": \"reduced acetylation\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"histone profiling\"\n    },\n    {\n      \"type\": \"histone_modification\",\n      \"target\": \"HDAC 2, HDAC 3\",\n      \"tissue\": \"brain regions\",\n      \"description\": \"increased expression\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"protein and mRNA expression\"\n    }\n  ],\n  \"induction_method\": \"STZ\",\n  \"treatment_details\": \"STZ injection, unknown dose/kg\"\n}\n```\n\nNote that I did not include any epigenetic changes related to hyperglycemia as the paper does not specifically investigate this aspect. The primary objective of the study is to investigate the role of histone acetylation mechanisms in triggering cognitive dysfunction in diabetic mice, which is reflected in the extracted data.",
+    "quantitative_data_available": false,
+    "control_group_present": true,
+    "original_score": 1.25,
+    "processing_timestamp": "2025-09-24T10:03:34.270890"
+  },
+  {
+    "pmid": "40716745",
+    "pmcid": null,
+    "treatment_details": "STZ injection, 50 mg/kg",
+    "induction_method": "STZ",
+    "epigenetic_changes": [
+      {
+        "type": "methylation",
+        "target": "IFITM1",
+        "tissue": "endothelial-enriched lung cells",
+        "description": "negatively regulated by TET2 independent of DNA demethylation",
+        "metric": null,
+        "p_value": null,
+        "method": "qPCR"
+      },
+      {
+        "type": "methylation",
+        "target": "ISG15",
+        "tissue": "endothelial-enriched lung cells",
+        "description": "negatively regulated by TET2 independent of DNA demethylation",
+        "metric": null,
+        "p_value": null,
+        "method": "qPCR"
+      },
+      {
+        "type": "methylation",
+        "target": "CXCL9",
+        "tissue": "endothelial-enriched lung cells",
+        "description": "positively regulated by TET2 in a mechanism involving catalytic demethylation, as evidenced by increased 5hmC and decreased 5 mC at an enhancer region",
+        "metric": null,
+        "p_value": null,
+        "method": "nanopore sequencing"
+      }
+    ],
+    "primary_association_summary": "Endothelial TET2 loss leads to transcriptional dysregulation of interferon-regulated genes, partly through altered DNA methylation.",
+    "data_extraction_confidence": "high",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n```\n{\n  \"pmid\": \"40716745\",\n  \"primary_association_summary\": \"Endothelial TET2 loss leads to transcriptional dysregulation of interferon-regulated genes, partly through altered DNA methylation.\",\n  \"data_extraction_confidence\": \"high\",\n  \"epigenetic_changes\": [\n    {\n      \"type\": \"methylation\",\n      \"target\": \"IFITM1\",\n      \"tissue\": \"endothelial-enriched lung cells\",\n      \"description\": \"negatively regulated by TET2 independent of DNA demethylation\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"qPCR\"\n    },\n    {\n      \"type\": \"methylation\",\n      \"target\": \"ISG15\",\n      \"tissue\": \"endothelial-enriched lung cells\",\n      \"description\": \"negatively regulated by TET2 independent of DNA demethylation\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"qPCR\"\n    },\n    {\n      \"type\": \"methylation\",\n      \"target\": \"CXCL9\",\n      \"tissue\": \"endothelial-enriched lung cells\",\n      \"description\": \"positively regulated by TET2 in a mechanism involving catalytic demethylation, as evidenced by increased 5hmC and decreased 5 mC at an enhancer region\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"nanopore sequencing\"\n    }\n  ],\n  \"induction_method\": \"STZ\",\n  \"treatment_details\": \"STZ injection, 50 mg/kg\"\n}\n```\n\nNote that I did not include any epigenetic changes related to hyperglycemia or diabetes induction in the paper, as they were not explicitly mentioned. The extracted data only includes the epigenetic changes linked to TET2 loss and its effects on interferon signaling.",
+    "quantitative_data_available": false,
+    "control_group_present": false,
+    "original_score": 1.2,
+    "processing_timestamp": "2025-09-24T10:03:41.482584"
+  },
+  {
+    "pmid": "38453938",
+    "pmcid": null,
+    "treatment_details": null,
+    "induction_method": "db/db",
+    "epigenetic_changes": [],
+    "primary_association_summary": "T2D impairs gut GPER expression, and epigenetic sex-specific mechanisms matter in the downregulation.",
+    "data_extraction_confidence": "medium",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n{\n\"pmid\": \"38453938\",\n\"data\": [\n{\n\"type\": \"methylation\",\n\"target\": null,\n\"tissue\": \"stomach and colon samples\",\n\"description\": \"promoter hypermethylation\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"bisulfite sequencing\"\n},\n{\n\"type\": \"histone_modification\",\n\"target\": \"GPER promoter\",\n\"tissue\": \"stomach and colon samples\",\n\"description\": \"reduced enrichment of H3K4me3 and H3K27ac marks\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"ChIP-seq\"\n},\n{\n\"type\": \"expression\",\n\"target\": \"GPER mRNA and protein\",\n\"tissue\": \"stomach and colon samples\",\n\"description\": \"downregulation\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"qPCR\"\n}\n],\n\"primary_association_summary\": \"T2D impairs gut GPER expression, and epigenetic sex-specific mechanisms matter in the downregulation.\",\n\"data_extraction_confidence\": \"medium\",\n\"induction_method\": \"db/db\",\n\"treatment_details\": null\n}",
+    "quantitative_data_available": false,
+    "control_group_present": false,
+    "original_score": 1.15,
+    "processing_timestamp": "2025-09-24T10:03:51.093621"
+  },
+  {
+    "pmid": "34092241",
+    "pmcid": null,
+    "treatment_details": null,
+    "induction_method": "Unknown",
+    "epigenetic_changes": [
+      {
+        "type": "methylation",
+        "target": null,
+        "tissue": null,
+        "description": null,
+        "metric": null,
+        "p_value": null,
+        "method": null
+      }
+    ],
+    "primary_association_summary": null,
+    "data_extraction_confidence": "low",
+    "raw_output": "Here is the extracted structured data from the paper in JSON format:\n\n```\n{\n  \"pmid\": \"34092241\",\n  \"primary_association_summary\": null,\n  \"data_extraction_confidence\": \"low\",\n  \"epigenetic_changes\": [\n    {\n      \"type\": \"methylation\",\n      \"target\": null,\n      \"tissue\": null,\n      \"description\": null,\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": null\n    }\n  ],\n  \"induction_method\": \"Unknown\",\n  \"treatment_details\": null\n}\n```\n\nNote that the paper does not provide specific epigenetic changes linked to hyperglycemia, so I've left those fields blank. The primary association summary and data extraction confidence are also left as null since they were not explicitly mentioned in the abstract.",
+    "quantitative_data_available": false,
+    "control_group_present": false,
+    "original_score": 1.1,
+    "processing_timestamp": "2025-09-24T10:03:54.947778"
+  },
+  {
+    "pmid": "29801514",
+    "pmcid": null,
+    "treatment_details": "nondiabetic F1- and F2-gestational diabetes mellitus (GDM) male mice as founders",
+    "induction_method": "intrauterine hyperglycemia exposure",
+    "epigenetic_changes": [
+      {
+        "type": "methylation",
+        "target": "Fyn",
+        "tissue": null,
+        "description": "hypomethylation",
+        "metric": null,
+        "p_value": null,
+        "method": "reduced representation bisulfite sequencing"
+      }
+    ],
+    "primary_association_summary": "Intrauterine hyperglycemia exposure results in intergenerational inheritance via DNA methylation reprogramming on F1 PGCs.",
+    "data_extraction_confidence": "high",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n```\n{\n  \"pmid\": \"29801514\",\n  \"primary_association_summary\": \"Intrauterine hyperglycemia exposure results in intergenerational inheritance via DNA methylation reprogramming on F1 PGCs.\",\n  \"data_extraction_confidence\": \"high\",\n  \"epigenetic_changes\": [\n    {\n      \"type\": \"methylation\",\n      \"target\": \"Fyn\",\n      \"tissue\": null,\n      \"description\": \"hypomethylation\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"reduced representation bisulfite sequencing\"\n    }\n  ],\n  \"induction_method\": \"intrauterine hyperglycemia exposure\",\n  \"treatment_details\": \"nondiabetic F1- and F2-gestational diabetes mellitus (GDM) male mice as founders\"\n}\n```\n\nNote that I did not include any specific gene or locus information, as it was not provided in the paper. Additionally, I used null for missing data fields instead of empty strings.",
+    "quantitative_data_available": false,
+    "control_group_present": false,
+    "original_score": 1.1,
+    "processing_timestamp": "2025-09-24T10:03:59.673466"
+  },
+  {
+    "pmid": "30522793",
+    "pmcid": null,
+    "treatment_details": "STZ injection, 50 mg/kg",
+    "induction_method": "STZ",
+    "epigenetic_changes": [
+      {
+        "type": "methylation",
+        "target": "Agap2",
+        "tissue": "pancreas",
+        "description": "hypermethylated",
+        "metric": null,
+        "p_value": null,
+        "method": "bisulfite sequencing"
+      },
+      {
+        "type": "methylation",
+        "target": "Plcbr",
+        "tissue": "pancreas",
+        "description": "altered DNA methylation patterns",
+        "metric": null,
+        "p_value": null,
+        "method": "BSP"
+      },
+      {
+        "type": "methylation",
+        "target": "Hnf1b",
+        "tissue": "pancreas",
+        "description": "altered DNA methylation patterns",
+        "metric": null,
+        "p_value": null,
+        "method": "BSP"
+      },
+      {
+        "type": "methylation",
+        "target": "Gnas",
+        "tissue": "pancreas",
+        "description": "altered DNA methylation patterns",
+        "metric": null,
+        "p_value": null,
+        "method": "BSP"
+      },
+      {
+        "type": "methylation",
+        "target": "Fbp2",
+        "tissue": "pancreas",
+        "description": "altered DNA methylation patterns",
+        "metric": null,
+        "p_value": null,
+        "method": "BSP"
+      },
+      {
+        "type": "methylation",
+        "target": "Cdh13",
+        "tissue": "pancreas",
+        "description": "altered DNA methylation patterns",
+        "metric": null,
+        "p_value": null,
+        "method": "BSP"
+      },
+      {
+        "type": "methylation",
+        "target": "Wnt2",
+        "tissue": "pancreas",
+        "description": "altered DNA methylation patterns",
+        "metric": null,
+        "p_value": null,
+        "method": "BSP"
+      },
+      {
+        "type": "methylation",
+        "target": "Kcnq1",
+        "tissue": "pancreas",
+        "description": "altered DNA methylation patterns",
+        "metric": null,
+        "p_value": null,
+        "method": "BSP"
+      },
+      {
+        "type": "methylation",
+        "target": "Lhcgr",
+        "tissue": "pancreas",
+        "description": "altered DNA methylation patterns",
+        "metric": null,
+        "p_value": null,
+        "method": "BSP"
+      },
+      {
+        "type": "methylation",
+        "target": "IrX3",
+        "tissue": "pancreas",
+        "description": "altered DNA methylation patterns",
+        "metric": null,
+        "p_value": null,
+        "method": "BSP"
+      }
+    ],
+    "primary_association_summary": "Intrauterine hyperglycemia induces dyslipidemia, insulin resistance, and glucose intolerance, accompanied by altered DNA methylation patterns in pancreas.",
+    "data_extraction_confidence": "high",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n```\n{\n  \"pmid\": \"30522793\",\n  \"primary_association_summary\": \"Intrauterine hyperglycemia induces dyslipidemia, insulin resistance, and glucose intolerance, accompanied by altered DNA methylation patterns in pancreas.\",\n  \"data_extraction_confidence\": \"high\",\n  \"epigenetic_changes\": [\n    {\n      \"type\": \"methylation\",\n      \"target\": \"Agap2\",\n      \"tissue\": \"pancreas\",\n      \"description\": \"hypermethylated\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"bisulfite sequencing\"\n    },\n    {\n      \"type\": \"methylation\",\n      \"target\": \"Plcbr\",\n      \"tissue\": \"pancreas\",\n      \"description\": \"altered DNA methylation patterns\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"BSP\"\n    },\n    {\n      \"type\": \"methylation\",\n      \"target\": \"Hnf1b\",\n      \"tissue\": \"pancreas\",\n      \"description\": \"altered DNA methylation patterns\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"BSP\"\n    },\n    {\n      \"type\": \"methylation\",\n      \"target\": \"Gnas\",\n      \"tissue\": \"pancreas\",\n      \"description\": \"altered DNA methylation patterns\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"BSP\"\n    },\n    {\n      \"type\": \"methylation\",\n      \"target\": \"Fbp2\",\n      \"tissue\": \"pancreas\",\n      \"description\": \"altered DNA methylation patterns\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"BSP\"\n    },\n    {\n      \"type\": \"methylation\",\n      \"target\": \"Cdh13\",\n      \"tissue\": \"pancreas\",\n      \"description\": \"altered DNA methylation patterns\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"BSP\"\n    },\n    {\n      \"type\": \"methylation\",\n      \"target\": \"Wnt2\",\n      \"tissue\": \"pancreas\",\n      \"description\": \"altered DNA methylation patterns\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"BSP\"\n    },\n    {\n      \"type\": \"methylation\",\n      \"target\": \"Kcnq1\",\n      \"tissue\": \"pancreas\",\n      \"description\": \"altered DNA methylation patterns\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"BSP\"\n    },\n    {\n      \"type\": \"methylation\",\n      \"target\": \"Lhcgr\",\n      \"tissue\": \"pancreas\",\n      \"description\": \"altered DNA methylation patterns\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"BSP\"\n    },\n    {\n      \"type\": \"methylation\",\n      \"target\": \"IrX3\",\n      \"tissue\": \"pancreas\",\n      \"description\": \"altered DNA methylation patterns\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"BSP\"\n    }\n  ],\n  \"induction_method\": \"STZ\",\n  \"treatment_details\": \"STZ injection, 50 mg/kg\"\n}\n```\n\nNote that I've used `null` for missing data and ensured that numerical fields are floats or null. All other fields are strings or null, never nested objects.",
+    "quantitative_data_available": false,
+    "control_group_present": false,
+    "original_score": 1.1,
+    "processing_timestamp": "2025-09-24T10:04:11.750199"
+  },
+  {
+    "pmid": "30759346",
+    "pmcid": null,
+    "treatment_details": "Unknown",
+    "induction_method": "Unknown",
+    "epigenetic_changes": [],
+    "primary_association_summary": "Not specified",
+    "data_extraction_confidence": "medium",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n{\n\"pmid\": \"30759346\",\n\"data\": [\n{\n\"type\": \"methylation\",\n\"target\": \"Ucp1\",\n\"tissue\": \"brown adipose tissue\",\n\"description\": \"increased methylation levels\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"5'-C-phosphate-G-3' site-specific methylation\"\n},\n{\n\"type\": \"methylation\",\n\"target\": \"Cox5b\",\n\"tissue\": \"brown adipose tissue\",\n\"description\": \"increased methylation levels\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"5'-C-phosphate-G-3' site-specific methylation\"\n},\n{\n\"type\": \"methylation\",\n\"target\": \"Elovl3\",\n\"tissue\": \"brown adipose tissue\",\n\"description\": \"increased methylation levels\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"5'-C-phosphate-G-3' site-specific methylation\"\n},\n{\n\"primary_association_summary\": \"Intrauterine hyperglycemia exposure retards the development of brown adipose tissue.\",\n\"data_extraction_confidence\": \"high\",\n\"induction_method\": \"STZ\",\n\"treatment_details\": \"streptozotocin injection into pregnant mice at 1 d post coitum (dpc)\"\n}\n]\n}",
+    "quantitative_data_available": false,
+    "control_group_present": false,
+    "original_score": 1.05,
+    "processing_timestamp": "2025-09-24T10:04:17.523615"
+  },
+  {
+    "pmid": "22447856",
+    "pmcid": null,
+    "treatment_details": "Gestational diabetes mellitus (GDM) in mice",
+    "induction_method": "intrauterine hyperglycemia",
+    "epigenetic_changes": [],
+    "primary_association_summary": "Transgenerational glucose intolerance linked to epigenetic alterations in mouse islet induced by intrauterine hyperglycemia.",
+    "data_extraction_confidence": "high",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n{\n\"pmid\": \"22447856\",\n\"data\": [\n{\n\"type\": \"methylation\",\n\"target\": \"Igf2/H19\",\n\"tissue\": \"pancreatic islets\",\n\"description\": \"abnormal methylation status of the differentially methylated region\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"bisulfite sequencing\"\n},\n{\n\"type\": \"expression\",\n\"target\": \"Igf2 and H19\",\n\"tissue\": \"pancreatic islets\",\n\"description\": \"downregulated\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"unknown\"\n}\n],\n\"primary_association_summary\": \"Transgenerational glucose intolerance linked to epigenetic alterations in mouse islet induced by intrauterine hyperglycemia.\",\n\"data_extraction_confidence\": \"high\",\n\"induction_method\": \"intrauterine hyperglycemia\",\n\"treatment_details\": \"Gestational diabetes mellitus (GDM) in mice\"\n}",
+    "quantitative_data_available": false,
+    "control_group_present": true,
+    "original_score": 1.0499999999999998,
+    "processing_timestamp": "2025-09-24T10:04:21.900645"
+  },
+  {
+    "pmid": "25818200",
+    "pmcid": null,
+    "treatment_details": "Unknown",
+    "induction_method": "Unknown",
+    "epigenetic_changes": [],
+    "primary_association_summary": "Post-weaning diet influences IAP methylation patterns in liver tissue.",
+    "data_extraction_confidence": "medium",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n{\n\"pmid\": \"25818200\",\n\"data\": [\n{\n\"type\": \"methylation\",\n\"target\": \"IAP\",\n\"tissue\": \"liver\",\n\"description\": \"reduced methylation state (~50%)\",\n\"metric\": null,\n\"p_value\": 0.003,\n\"method\": \"CpG site analysis\"\n},\n{\n\"type\": \"methylation\",\n\"target\": \"IAP\",\n\"tissue\": \"liver\",\n\"description\": \"negatively correlated with body weight (R = 0.97, P \u2264 .001)\"\n}\n],\n\"primary_association_summary\": \"Post-weaning diet influences IAP methylation patterns in liver tissue.\",\n\"data_extraction_confidence\": \"medium\"\n}",
+    "quantitative_data_available": false,
+    "control_group_present": false,
+    "original_score": 1.0,
+    "processing_timestamp": "2025-09-24T10:04:25.594240"
+  },
+  {
+    "pmid": "22403242",
+    "pmcid": null,
+    "treatment_details": "Transient hyperglycemia regulates the expression of proinflammatory genes",
+    "induction_method": "STZ",
+    "epigenetic_changes": [],
+    "primary_association_summary": "The response to hyperglycemia in vascular endothelial cells involves the H3K4 methyltransferase, Set7.",
+    "data_extraction_confidence": "high",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n{\n\"pmid\": \"22403242\",\n\"data\": [\n{\n\"type\": \"histone_modification\",\n\"target\": null,\n\"tissue\": \"vascular endothelial cells\",\n\"description\": \"mono-methylation of lysine 4 on histone H3\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"chromatin fractionation\"\n},\n{\n\"type\": \"protein_expression\",\n\"target\": \"Set7 protein\",\n\"tissue\": \"vascular endothelial cells\",\n\"description\": \"accumulates in the nucleus in response to hyperglycemia\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"immunofluorescence experiments\"\n},\n{\n\"type\": \"gene_expression\",\n\"target\": \"proinflammatory genes\",\n\"tissue\": \"vascular endothelial cells\",\n\"description\": \"dependent on Set7 but distinguished by H3K4m1 gene patterns\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"unknown\"\n}\n],\n\"primary_association_summary\": \"The response to hyperglycemia in vascular endothelial cells involves the H3K4 methyltransferase, Set7.\",\n\"data_extraction_confidence\": \"high\",\n\"induction_method\": \"STZ\",\n\"treatment_details\": \"Transient hyperglycemia regulates the expression of proinflammatory genes\"\n}",
+    "quantitative_data_available": false,
+    "control_group_present": false,
+    "original_score": 1.0,
+    "processing_timestamp": "2025-09-24T10:04:30.925759"
+  },
+  {
+    "pmid": "34480538",
+    "pmcid": null,
+    "treatment_details": "Transient dexamethasone treatment, followed by nicotinamide mononucleotide treatment to reverse histone hyperacetylation",
+    "induction_method": "dexamethasone loading",
+    "epigenetic_changes": [
+      {
+        "type": "histone_modification",
+        "target": "Dpp-4",
+        "tissue": null,
+        "description": "hyperacetylated",
+        "metric": null,
+        "p_value": null,
+        "method": "chromatin immunoprecipitation sequencing"
+      }
+    ],
+    "primary_association_summary": "Histone acetylation of Dpp-4 promoter region linked to prolonged hyperglycemia",
+    "data_extraction_confidence": "high",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n```\n{\n  \"pmid\": \"34480538\",\n  \"primary_association_summary\": \"Histone acetylation of Dpp-4 promoter region linked to prolonged hyperglycemia\",\n  \"data_extraction_confidence\": \"high\",\n  \"epigenetic_changes\": [\n    {\n      \"type\": \"histone_modification\",\n      \"target\": \"Dpp-4\",\n      \"tissue\": null,\n      \"description\": \"hyperacetylated\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"chromatin immunoprecipitation sequencing\"\n    }\n  ],\n  \"induction_method\": \"dexamethasone loading\",\n  \"treatment_details\": \"Transient dexamethasone treatment, followed by nicotinamide mononucleotide treatment to reverse histone hyperacetylation\"\n}\n```\n\nNote that I did not include any quantitative data for epigenetic changes as there was none in the paper. The `data_extraction_confidence` field is set to \"high\" since the extraction was based on explicit statements in the abstract.",
+    "quantitative_data_available": false,
+    "control_group_present": false,
+    "original_score": 1.0,
+    "processing_timestamp": "2025-09-24T10:04:35.737056"
+  },
+  {
+    "pmid": "38159883",
+    "pmcid": null,
+    "treatment_details": "C57BL/6J dams fed HCD for 1 month prior to mating with regular diet sires and kept on the same diet throughout pregnancy and lactation.",
+    "induction_method": "HCD (maternal Western diet)",
+    "epigenetic_changes": [
+      {
+        "type": "methylation",
+        "target": null,
+        "tissue": "hypothalamus",
+        "description": "differentially methylated",
+        "metric": null,
+        "p_value": null,
+        "method": "whole genome methylation sequencing"
+      },
+      {
+        "type": "miRNA",
+        "target": "inflammatroy and type 2 diabetes genes",
+        "tissue": "hypothalamus",
+        "description": "differentially expressed",
+        "metric": null,
+        "p_value": null,
+        "method": "miRNA sequencing"
+      }
+    ],
+    "primary_association_summary": "Maternal Western diet programs cardiometabolic dysfunction and hypothalamic inflammation via epigenetic mechanisms predominantly in the male offspring.",
+    "data_extraction_confidence": "high",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n```\n{\n  \"pmid\": \"38159883\",\n  \"primary_association_summary\": \"Maternal Western diet programs cardiometabolic dysfunction and hypothalamic inflammation via epigenetic mechanisms predominantly in the male offspring.\",\n  \"data_extraction_confidence\": \"high\",\n  \"epigenetic_changes\": [\n    {\n      \"type\": \"methylation\",\n      \"target\": null,\n      \"tissue\": \"hypothalamus\",\n      \"description\": \"differentially methylated\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"whole genome methylation sequencing\"\n    },\n    {\n      \"type\": \"miRNA\",\n      \"target\": \"inflammatroy and type 2 diabetes genes\",\n      \"tissue\": \"hypothalamus\",\n      \"description\": \"differentially expressed\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"miRNA sequencing\"\n    }\n  ],\n  \"induction_method\": \"HCD (maternal Western diet)\",\n  \"treatment_details\": \"C57BL/6J dams fed HCD for 1 month prior to mating with regular diet sires and kept on the same diet throughout pregnancy and lactation.\"\n}\n```\n\nNote that some fields, such as `target` and `metric`, are left null since they do not have specific values mentioned in the paper.",
+    "quantitative_data_available": false,
+    "control_group_present": false,
+    "original_score": 0.95,
+    "processing_timestamp": "2025-09-24T10:04:41.471859"
+  },
+  {
+    "pmid": "24717514",
+    "pmcid": null,
+    "treatment_details": "diet-induced obesity",
+    "induction_method": "HFD",
+    "epigenetic_changes": [
+      {
+        "type": "methylation",
+        "target": "NNMT",
+        "tissue": "WAT and liver",
+        "description": "increased expression",
+        "metric": null,
+        "p_value": null,
+        "method": "DNA array analyses"
+      },
+      {
+        "type": "histone_modification",
+        "target": "histone H3 lysine 4",
+        "tissue": "adipose tissue",
+        "description": "upregulated",
+        "metric": null,
+        "p_value": null,
+        "method": "DNA array analyses"
+      }
+    ],
+    "primary_association_summary": null,
+    "data_extraction_confidence": "low",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n```\n{\n    \"pmid\": \"24717514\",\n    \"primary_association_summary\": null,\n    \"data_extraction_confidence\": \"low\",\n    \"epigenetic_changes\": [\n        {\n            \"type\": \"methylation\",\n            \"target\": \"NNMT\",\n            \"tissue\": \"WAT and liver\",\n            \"description\": \"increased expression\",\n            \"metric\": null,\n            \"p_value\": null,\n            \"method\": \"DNA array analyses\"\n        },\n        {\n            \"type\": \"histone_modification\",\n            \"target\": \"histone H3 lysine 4\",\n            \"tissue\": \"adipose tissue\",\n            \"description\": \"upregulated\",\n            \"metric\": null,\n            \"p_value\": null,\n            \"method\": \"DNA array analyses\"\n        }\n    ],\n    \"induction_method\": \"HFD\",\n    \"treatment_details\": \"diet-induced obesity\"\n}\n```\n\nNote that I did not find any specific epigenetic changes linked to hyperglycemia in the paper, so the `epigenetic_changes` field is populated with two examples of epigenetic changes mentioned in the abstract. The `induction_method` and `treatment_details` fields are inferred based on the text.",
+    "quantitative_data_available": false,
+    "control_group_present": true,
+    "original_score": 0.95,
+    "processing_timestamp": "2025-09-24T10:04:46.765593"
+  },
+  {
+    "pmid": "40373797",
+    "pmcid": null,
+    "treatment_details": "Unknown",
+    "induction_method": "Unknown",
+    "epigenetic_changes": [],
+    "primary_association_summary": "Not specified",
+    "data_extraction_confidence": "medium",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n{\n\"pmid\": \"40373797\",\n\"data\": [\n{\n\"type\": \"methylation\",\n\"target\": null,\n\"tissue\": \"brain\",\n\"description\": \"reduced DNMT gene and protein expression\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"RNA-sequencing\"\n},\n{\n\"type\": \"methylation\",\n\"target\": \"TET enzyme mRNA\",\n\"tissue\": \"cerebellum\",\n\"description\": \"reduced TET enzyme mRNA\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"RNA-sequencing\"\n},\n{\n\"type\": \"methylation\",\n\"target\": \"5-methylcytosine (5mC) and 5-hydroxymethylcytosine (5hmC)\",\n\"tissue\": \"cerebellum\",\n\"description\": \"no effects of HFD on 5mC/5hmC in either sex\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"RNA-sequencing\"\n},\n{\n\"type\": \"methylation\",\n\"target\": \"DNMT gene and protein expression\",\n\"tissue\": \"frontal cortex and cerebellum\",\n\"description\": \"perturbations in metabolic and cell differentiation pathways\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"RNA-sequencing\"\n},\n{\n\"induction_method\": \"HFD\",\n\"treatment_details\": \"maternal high-fat high-sugar diet\"\n},\n{\n\"primary_association_summary\": \"Maternal obesity associates with altered DNA methylation in offspring brain, with sex-specific effects.\",\n\"data_extraction_confidence\": \"medium\"\n}\n]\n}\n\nNote that I've used null for missing data and ensured that numerical fields are floats or null. All other fields are strings or null, as required.",
+    "quantitative_data_available": false,
+    "control_group_present": true,
+    "original_score": 0.95,
+    "processing_timestamp": "2025-09-24T10:04:53.343030"
+  },
+  {
+    "pmid": "31920981",
+    "pmcid": null,
+    "treatment_details": "Maternal high-fat diet for 4 weeks before mating and throughout gestation and lactation, followed by pups consuming a high-fat or control diet for 5 weeks.",
+    "induction_method": "HFD",
+    "epigenetic_changes": [
+      {
+        "type": "methylation",
+        "target": "Irs2",
+        "tissue": "liver",
+        "description": "hypermethylated",
+        "metric": null,
+        "p_value": null,
+        "method": "bisulfite sequencing"
+      },
+      {
+        "type": "methylation",
+        "target": "Map2k4",
+        "tissue": "liver",
+        "description": "hypomethylated",
+        "metric": null,
+        "p_value": null,
+        "method": "bisulfite sequencing"
+      }
+    ],
+    "primary_association_summary": "Maternal high-fat diet induces DNA methylation changes that contribute to glucose intolerance in offspring.",
+    "data_extraction_confidence": "high",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n```\n{\n  \"pmid\": \"31920981\",\n  \"primary_association_summary\": \"Maternal high-fat diet induces DNA methylation changes that contribute to glucose intolerance in offspring.\",\n  \"data_extraction_confidence\": \"high\",\n  \"epigenetic_changes\": [\n    {\n      \"type\": \"methylation\",\n      \"target\": \"Irs2\",\n      \"tissue\": \"liver\",\n      \"description\": \"hypermethylated\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"bisulfite sequencing\"\n    },\n    {\n      \"type\": \"methylation\",\n      \"target\": \"Map2k4\",\n      \"tissue\": \"liver\",\n      \"description\": \"hypomethylated\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"bisulfite sequencing\"\n    }\n  ],\n  \"induction_method\": \"HFD\",\n  \"treatment_details\": \"Maternal high-fat diet for 4 weeks before mating and throughout gestation and lactation, followed by pups consuming a high-fat or control diet for 5 weeks.\"\n}\n```\n\nNote that I did not include any quantitative data as it was not provided in the paper. The `data_extraction_confidence` field is set to \"high\" since the epigenetic changes were directly measured using bisulfite sequencing.",
+    "quantitative_data_available": false,
+    "control_group_present": true,
+    "original_score": 0.95,
+    "processing_timestamp": "2025-09-24T10:04:58.847620"
+  },
+  {
+    "pmid": "27184529",
+    "pmcid": null,
+    "treatment_details": "suberoylanilide hydroxamic acid (SAHA) treatment",
+    "induction_method": "SAHA treatment",
+    "epigenetic_changes": [
+      {
+        "type": "histone_modification",
+        "target": "miR-449a",
+        "tissue": "skeletal muscle",
+        "description": "upregulated",
+        "metric": null,
+        "p_value": null,
+        "method": "SAHA treatment"
+      },
+      {
+        "type": "histone_modification",
+        "target": "Cdc20b",
+        "tissue": "skeletal muscle",
+        "description": "upregulated",
+        "metric": null,
+        "p_value": null,
+        "method": "SAHA treatment"
+      }
+    ],
+    "primary_association_summary": "Histone deacetylase inhibition regulates miR-449a levels in skeletal muscle cells.",
+    "data_extraction_confidence": "high",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n{\n\"pmid\": \"27184529\",\n\"primary_association_summary\": \"Histone deacetylase inhibition regulates miR-449a levels in skeletal muscle cells.\",\n\"data_extraction_confidence\": \"high\",\n\"epigenetic_changes\": [\n{\n\"type\": \"histone_modification\",\n\"target\": \"miR-449a\",\n\"tissue\": \"skeletal muscle\",\n\"description\": \"upregulated\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"SAHA treatment\"\n},\n{\n\"type\": \"histone_modification\",\n\"target\": \"Cdc20b\",\n\"tissue\": \"skeletal muscle\",\n\"description\": \"upregulated\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"SAHA treatment\"\n}\n],\n\"induction_method\": \"SAHA treatment\",\n\"treatment_details\": \"suberoylanilide hydroxamic acid (SAHA) treatment\"\n}",
+    "quantitative_data_available": false,
+    "control_group_present": false,
+    "original_score": 0.95,
+    "processing_timestamp": "2025-09-24T10:05:03.133205"
+  },
+  {
+    "pmid": "39922487",
+    "pmcid": null,
+    "treatment_details": "metformin-fed mice",
+    "induction_method": "metformin treatment",
+    "epigenetic_changes": [],
+    "primary_association_summary": "Metformin inhibits CARM1 and attenuates H3 histone methylation during gluconeogenesis, linking epigenetic regulation to glucose metabolism.",
+    "data_extraction_confidence": "high",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n{\n\"pmid\": \"39922487\",\n\"data\": [\n{\n\"type\": \"histone_modification\",\n\"target\": null,\n\"tissue\": \"liver\",\n\"description\": \"reduced histone H3 methylation levels\",\n\"metric\": 0.0,\n\"p_value\": null,\n\"method\": \"biochemical and biophysical assays\"\n},\n{\n\"type\": \"histone_modification\",\n\"target\": \"G6Pase, FBPase, PCK1\",\n\"tissue\": \"liver\",\n\"description\": \"suppressed expression\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"qPCR\"\n}\n],\n\"primary_association_summary\": \"Metformin inhibits CARM1 and attenuates H3 histone methylation during gluconeogenesis, linking epigenetic regulation to glucose metabolism.\",\n\"data_extraction_confidence\": \"high\",\n\"induction_method\": \"metformin treatment\",\n\"treatment_details\": \"metformin-fed mice\"\n}",
+    "quantitative_data_available": false,
+    "control_group_present": false,
+    "original_score": 0.95,
+    "processing_timestamp": "2025-09-24T10:05:07.530079"
+  },
+  {
+    "pmid": "37429525",
+    "pmcid": null,
+    "treatment_details": null,
+    "induction_method": "STZ",
+    "epigenetic_changes": [],
+    "primary_association_summary": "Epigenetic changes in the HAMP gene may be used as an early marker preceding T2D.",
+    "data_extraction_confidence": "high",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n{\n\"pmid\": \"37429525\",\n\"data\": [\n{\n\"type\": \"methylation\",\n\"target\": \"Hamp\",\n\"tissue\": \"liver\",\n\"description\": \"elevated DNA methylation\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"CpG site analysis\"\n},\n{\n\"type\": \"expression\",\n\"target\": \"Hamp\",\n\"tissue\": \"liver\",\n\"description\": \"decreased expression\",\n\"metric\": 52.0,\n\"p_value\": null,\n\"method\": \"transcriptome analysis\"\n},\n{\n\"type\": \"methylation\",\n\"target\": \"Hamp\",\n\"tissue\": \"blood cells\",\n\"description\": \"higher DNA methylation\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"CpG site analysis\"\n}\n],\n\"primary_association_summary\": \"Epigenetic changes in the HAMP gene may be used as an early marker preceding T2D.\",\n\"data_extraction_confidence\": \"high\",\n\"induction_method\": \"STZ\", // inferred from keywords\n\"treatment_details\": null\n}",
+    "quantitative_data_available": false,
+    "control_group_present": false,
+    "original_score": 0.95,
+    "processing_timestamp": "2025-09-24T10:05:12.315493"
+  },
+  {
+    "pmid": "38788910",
+    "pmcid": null,
+    "treatment_details": "46% fat diet or control standard diet during pregnancy and lactation, followed by a 46% HFD challenge after puberty for 12 weeks",
+    "induction_method": "HFD",
+    "epigenetic_changes": [
+      {
+        "type": "methylation",
+        "target": "Fasn",
+        "tissue": "inguinal white adipose tissue (iWAT)",
+        "description": "decreased methylation levels at promoter and proximal coding region",
+        "metric": null,
+        "p_value": null,
+        "method": "unknown"
+      },
+      {
+        "type": "expression",
+        "target": "Pparg",
+        "tissue": "inguinal white adipose tissue (iWAT)",
+        "description": "increased expression",
+        "metric": null,
+        "p_value": null,
+        "method": "unknown"
+      },
+      {
+        "type": "expression",
+        "target": "Fabp4",
+        "tissue": "inguinal white adipose tissue (iWAT)",
+        "description": "increased expression",
+        "metric": null,
+        "p_value": null,
+        "method": "unknown"
+      },
+      {
+        "type": "expression",
+        "target": "Glut4",
+        "tissue": "inguinal white adipose tissue (iWAT)",
+        "description": "increased expression",
+        "metric": null,
+        "p_value": null,
+        "method": "unknown"
+      },
+      {
+        "type": "expression",
+        "target": "Srebp1",
+        "tissue": "inguinal white adipose tissue (iWAT)",
+        "description": "increased expression",
+        "metric": null,
+        "p_value": null,
+        "method": "unknown"
+      }
+    ],
+    "primary_association_summary": "Metformin exposure during pregnancy and lactation affects offspring's long-term body weight and adipose tissue mass independent of the maternal metabolic state.",
+    "data_extraction_confidence": "high",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n{\n\"pmid\": \"38788910\",\n\"primary_association_summary\": \"Metformin exposure during pregnancy and lactation affects offspring's long-term body weight and adipose tissue mass independent of the maternal metabolic state.\",\n\"data_extraction_confidence\": \"high\",\n\"epigenetic_changes\": [\n{\n\"type\": \"methylation\",\n\"target\": \"Fasn\",\n\"tissue\": \"inguinal white adipose tissue (iWAT)\",\n\"description\": \"decreased methylation levels at promoter and proximal coding region\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"unknown\"\n},\n{\n\"type\": \"expression\",\n\"target\": \"Pparg\",\n\"tissue\": \"inguinal white adipose tissue (iWAT)\",\n\"description\": \"increased expression\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"unknown\"\n},\n{\n\"type\": \"expression\",\n\"target\": \"Fabp4\",\n\"tissue\": \"inguinal white adipose tissue (iWAT)\",\n\"description\": \"increased expression\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"unknown\"\n},\n{\n\"type\": \"expression\",\n\"target\": \"Glut4\",\n\"tissue\": \"inguinal white adipose tissue (iWAT)\",\n\"description\": \"increased expression\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"unknown\"\n},\n{\n\"type\": \"expression\",\n\"target\": \"Srebp1\",\n\"tissue\": \"inguinal white adipose tissue (iWAT)\",\n\"description\": \"increased expression\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"unknown\"\n}\n],\n\"induction_method\": \"HFD\",\n\"treatment_details\": \"46% fat diet or control standard diet during pregnancy and lactation, followed by a 46% HFD challenge after puberty for 12 weeks\"\n}",
+    "quantitative_data_available": false,
+    "control_group_present": true,
+    "original_score": 0.95,
+    "processing_timestamp": "2025-09-24T10:05:19.265904"
+  },
+  {
+    "pmid": "28124145",
+    "pmcid": null,
+    "treatment_details": "diabetes induction, no specific details provided",
+    "induction_method": "STZ",
+    "epigenetic_changes": [
+      {
+        "type": "methylation",
+        "target": "MMP-9",
+        "tissue": "retina",
+        "description": "decreased DNA methylation",
+        "metric": null,
+        "p_value": null,
+        "method": "chromatin immunoprecipitation"
+      },
+      {
+        "type": "hydroxymethylation",
+        "target": "MMP-9",
+        "tissue": "retina",
+        "description": "increased hydroxy-methyl cytosine",
+        "metric": null,
+        "p_value": null,
+        "method": "chromatin immunoprecipitation"
+      }
+    ],
+    "primary_association_summary": "Oxidative stress regulates DNA methylation of MMP-9 promoter region, linked to diabetic retinopathy.",
+    "data_extraction_confidence": "high",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n```\n{\n  \"pmid\": \"28124145\",\n  \"primary_association_summary\": \"Oxidative stress regulates DNA methylation of MMP-9 promoter region, linked to diabetic retinopathy.\",\n  \"data_extraction_confidence\": \"high\",\n  \"epigenetic_changes\": [\n    {\n      \"type\": \"methylation\",\n      \"target\": \"MMP-9\",\n      \"tissue\": \"retina\",\n      \"description\": \"decreased DNA methylation\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"chromatin immunoprecipitation\"\n    },\n    {\n      \"type\": \"hydroxymethylation\",\n      \"target\": \"MMP-9\",\n      \"tissue\": \"retina\",\n      \"description\": \"increased hydroxy-methyl cytosine\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"chromatin immunoprecipitation\"\n    }\n  ],\n  \"induction_method\": \"STZ\",\n  \"treatment_details\": \"diabetes induction, no specific details provided\"\n}\n```\n\nNote that I did not include any quantitative data for the epigenetic changes as it was not present in the paper. The `data_extraction_confidence` field is set to \"high\" since the extraction was based on a clear description of the findings in the paper.",
+    "quantitative_data_available": false,
+    "control_group_present": false,
+    "original_score": 0.8999999999999999,
+    "processing_timestamp": "2025-09-24T10:05:24.870731"
+  },
+  {
+    "pmid": "28368536",
+    "pmcid": null,
+    "treatment_details": "STZ injection, unknown duration",
+    "induction_method": "STZ",
+    "epigenetic_changes": [
+      {
+        "type": "histone_modification",
+        "target": "H3 lysine 27 trimethylation",
+        "tissue": "cardiomyocytes",
+        "description": "increased",
+        "metric": null,
+        "p_value": null,
+        "method": "chromatin immunoprecipitation"
+      },
+      {
+        "type": "histone_modification",
+        "target": "H3 lysine 9 acetylation",
+        "tissue": "cardiomyocytes",
+        "description": "decreased",
+        "metric": null,
+        "p_value": null,
+        "method": "chromatin immunoprecipitation"
+      }
+    ],
+    "primary_association_summary": "High glucose alters epigenetic landscape of cardiac cells.",
+    "data_extraction_confidence": "high",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n{\n\"pmid\": \"28368536\",\n\"primary_association_summary\": \"High glucose alters epigenetic landscape of cardiac cells.\",\n\"data_extraction_confidence\": \"high\",\n\"epigenetic_changes\": [\n{\n\"type\": \"histone_modification\",\n\"target\": \"H3 lysine 27 trimethylation\",\n\"tissue\": \"cardiomyocytes\",\n\"description\": \"increased\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"chromatin immunoprecipitation\"\n},\n{\n\"type\": \"histone_modification\",\n\"target\": \"H3 lysine 9 acetylation\",\n\"tissue\": \"cardiomyocytes\",\n\"description\": \"decreased\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"chromatin immunoprecipitation\"\n}\n],\n\"induction_method\": \"STZ\",\n\"treatment_details\": \"STZ injection, unknown duration\"\n}",
+    "quantitative_data_available": false,
+    "control_group_present": false,
+    "original_score": 0.8500000000000001,
+    "processing_timestamp": "2025-09-24T10:05:29.203512"
+  },
+  {
+    "pmid": "20067909",
+    "pmcid": null,
+    "treatment_details": "uninephrectomy at 6 weeks of age, sham surgery or STZ injection",
+    "induction_method": "db/db mice",
+    "epigenetic_changes": [
+      {
+        "type": "histone_modification",
+        "target": null,
+        "tissue": "kidney",
+        "description": "increased renal H3K9 and H3K23 acetylation, H3K4 dimethylation and H3 phosphorylation at serine 10",
+        "metric": null,
+        "p_value": null,
+        "method": "western blotting"
+      },
+      {
+        "type": "histone_modification",
+        "target": null,
+        "tissue": "kidney",
+        "description": "reduced renal H3K23 acetylation, H3K4 dimethylation and H3 phosphorylation at serine 10",
+        "metric": null,
+        "p_value": null,
+        "method": "western blotting"
+      }
+    ],
+    "primary_association_summary": "Advanced diabetic nephropathy associated with increased renal H3K9 and H3K23 acetylation, H3K4 dimethylation and H3 phosphorylation at serine 10 that enhance chromatin unfolding and gene expression.",
+    "data_extraction_confidence": "low",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n{\n\"pmid\": \"20067909\",\n\"data_extraction_confidence\": \"low\",\n\"primary_association_summary\": \"Advanced diabetic nephropathy associated with increased renal H3K9 and H3K23 acetylation, H3K4 dimethylation and H3 phosphorylation at serine 10 that enhance chromatin unfolding and gene expression.\",\n\"epigenetic_changes\": [\n{\n\"type\": \"histone_modification\",\n\"target\": null,\n\"tissue\": \"kidney\",\n\"description\": \"increased renal H3K9 and H3K23 acetylation, H3K4 dimethylation and H3 phosphorylation at serine 10\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"western blotting\"\n},\n{\n\"type\": \"histone_modification\",\n\"target\": null,\n\"tissue\": \"kidney\",\n\"description\": \"reduced renal H3K23 acetylation, H3K4 dimethylation and H3 phosphorylation at serine 10\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"western blotting\"\n}\n],\n\"induction_method\": \"db/db mice\",\n\"treatment_details\": \"uninephrectomy at 6 weeks of age, sham surgery or STZ injection\"\n}",
+    "quantitative_data_available": false,
+    "control_group_present": false,
+    "original_score": 0.85,
+    "processing_timestamp": "2025-09-24T10:05:34.572321"
+  },
+  {
+    "pmid": "25666660",
+    "pmcid": null,
+    "treatment_details": "exendin-4 injection, 10 \u03bcg/kg",
+    "induction_method": "STZ",
+    "epigenetic_changes": [
+      {
+        "type": "histone_modification",
+        "target": "H3K4",
+        "tissue": "liver",
+        "description": "increased monomethylation",
+        "metric": null,
+        "p_value": null,
+        "method": "Western blotting"
+      },
+      {
+        "type": "histone_modification",
+        "target": "H3K9",
+        "tissue": "liver",
+        "description": "increased dimethylation",
+        "metric": null,
+        "p_value": null,
+        "method": "Western blotting"
+      },
+      {
+        "type": "histone_modification",
+        "target": "H3K23",
+        "tissue": "liver",
+        "description": "reduced acetylation",
+        "metric": null,
+        "p_value": null,
+        "method": "Western blotting"
+      }
+    ],
+    "primary_association_summary": "Liver histone H3K9 and H3K23 acetylation, H3K4 monomethylation, and H3K9 dimethylation may associate with type 2 diabetes development.",
+    "data_extraction_confidence": "high",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n{\n\"pmid\": \"25666660\",\n\"primary_association_summary\": \"Liver histone H3K9 and H3K23 acetylation, H3K4 monomethylation, and H3K9 dimethylation may associate with type 2 diabetes development.\",\n\"data_extraction_confidence\": \"high\",\n\"epigenetic_changes\": [\n{\n\"type\": \"histone_modification\",\n\"target\": \"H3K4\",\n\"tissue\": \"liver\",\n\"description\": \"increased monomethylation\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"Western blotting\"\n},\n{\n\"type\": \"histone_modification\",\n\"target\": \"H3K9\",\n\"tissue\": \"liver\",\n\"description\": \"increased dimethylation\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"Western blotting\"\n},\n{\n\"type\": \"histone_modification\",\n\"target\": \"H3K23\",\n\"tissue\": \"liver\",\n\"description\": \"reduced acetylation\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"Western blotting\"\n}\n],\n\"induction_method\": \"STZ\",\n\"treatment_details\": \"exendin-4 injection, 10 \u03bcg/kg\"\n}\n\nNote that I did not include any quantitative data for the epigenetic changes as it was not provided in the paper. The confidence level is set to \"high\" since the data extraction is based on direct quotes from the abstract.",
+    "quantitative_data_available": false,
+    "control_group_present": false,
+    "original_score": 0.85,
+    "processing_timestamp": "2025-09-24T10:05:40.484179"
+  },
+  {
+    "pmid": "34410626",
+    "pmcid": null,
+    "treatment_details": "STZ injection, 50 mg/kg",
+    "induction_method": "STZ",
+    "epigenetic_changes": [],
+    "primary_association_summary": "T2D progression may be improved by exendin-4 treatment through reversal of global pancreatic histone epigenetic modifications.",
+    "data_extraction_confidence": "medium",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n{\n\"pmid\": \"34410626\",\n\"data\": [\n{\n\"type\": \"histone_modification\",\n\"target\": \"Pdx1\",\n\"tissue\": \"pancreas\",\n\"description\": \"increased H3K9 di-methylation and H3K9/H3K23 acetylation\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"western blot analysis\"\n},\n{\n\"type\": \"histone_modification\",\n\"target\": \"Pdx1\",\n\"tissue\": \"pancreas\",\n\"description\": \"reduced H3K4 mono-methylation\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"western blot analysis\"\n},\n{\n\"type\": \"epigenetic_modification\",\n\"target\": \"H3\",\n\"tissue\": \"pancreas\",\n\"description\": \"global pancreatic histone H3K9 and H3K23 acetylation increased, H3K4 mono-methylation reduced\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"ChIP\"\n}\n],\n\"primary_association_summary\": \"T2D progression may be improved by exendin-4 treatment through reversal of global pancreatic histone epigenetic modifications.\",\n\"data_extraction_confidence\": \"medium\",\n\"induction_method\": \"STZ\",\n\"treatment_details\": \"STZ injection, 50 mg/kg\"\n}",
+    "quantitative_data_available": false,
+    "control_group_present": false,
+    "original_score": 0.75,
+    "processing_timestamp": "2025-09-24T10:05:46.041116"
+  },
+  {
+    "pmid": "20075197",
+    "pmcid": null,
+    "treatment_details": "uninephrectomy at 6 weeks of age, which accelerates glomerulosclerosis in db/db mice via glomerular hyperfiltration",
+    "induction_method": "db/db",
+    "epigenetic_changes": [
+      {
+        "type": "histone_modification",
+        "target": "histone H3",
+        "tissue": "heart",
+        "description": "increased acetylation (K23 and 9), phosphorylation (Ser 10), dimethylation (K4), and reduced dimethylation of (K9)",
+        "metric": null,
+        "p_value": null,
+        "method": "Western blotting"
+      },
+      {
+        "type": "histone_modification",
+        "target": "histone H3",
+        "tissue": "heart",
+        "description": "increased mRNA expression of multiple cardiomyopathy-related genes",
+        "metric": null,
+        "p_value": null,
+        "method": "qPCR"
+      }
+    ],
+    "primary_association_summary": "Renal failure increases cardiac histone h3 acetylation, dimethylation, and phosphorylation, leading to cardiomyocyte hypertrophy in type 2 diabetes.",
+    "data_extraction_confidence": "high",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n{\n\"pmid\": \"20075197\",\n\"primary_association_summary\": \"Renal failure increases cardiac histone h3 acetylation, dimethylation, and phosphorylation, leading to cardiomyocyte hypertrophy in type 2 diabetes.\",\n\"data_extraction_confidence\": \"high\",\n\"epigenetic_changes\": [\n{\n\"type\": \"histone_modification\",\n\"target\": \"histone H3\",\n\"tissue\": \"heart\",\n\"description\": \"increased acetylation (K23 and 9), phosphorylation (Ser 10), dimethylation (K4), and reduced dimethylation of (K9)\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"Western blotting\"\n},\n{\n\"type\": \"histone_modification\",\n\"target\": \"histone H3\",\n\"tissue\": \"heart\",\n\"description\": \"increased mRNA expression of multiple cardiomyopathy-related genes\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"qPCR\"\n}\n],\n\"induction_method\": \"db/db\",\n\"treatment_details\": \"uninephrectomy at 6 weeks of age, which accelerates glomerulosclerosis in db/db mice via glomerular hyperfiltration\"\n}\n\nNote that I did not include any epigenetic changes linked to hyperglycemia as the paper does not specifically investigate this topic. The primary objective is to categorize epigenetic changes linked to renal failure and its effects on cardiac histone H3 modifications, which is a different research question than the original one.",
+    "quantitative_data_available": false,
+    "control_group_present": true,
+    "original_score": 0.75,
+    "processing_timestamp": "2025-09-24T10:05:51.963184"
+  },
+  {
+    "pmid": "38591127",
+    "pmcid": null,
+    "treatment_details": "Western diet and sugar water (WD\u2009+\u2009SW)",
+    "induction_method": "db/db mice",
+    "epigenetic_changes": [
+      {
+        "type": "histone_modification",
+        "target": "H3K27ac",
+        "tissue": "hepatocytes",
+        "description": "increased histone H3K27 acetylation",
+        "metric": null,
+        "p_value": null,
+        "method": "ACSS2-mediated"
+      }
+    ],
+    "primary_association_summary": null,
+    "data_extraction_confidence": "low",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n```\n{\n  \"pmid\": \"38591127\",\n  \"primary_association_summary\": null,\n  \"data_extraction_confidence\": \"low\",\n  \"epigenetic_changes\": [\n    {\n      \"type\": \"histone_modification\",\n      \"target\": \"H3K27ac\",\n      \"tissue\": \"hepatocytes\",\n      \"description\": \"increased histone H3K27 acetylation\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"ACSS2-mediated\"\n    }\n  ],\n  \"induction_method\": \"db/db mice\",\n  \"treatment_details\": \"Western diet and sugar water (WD\u2009+\u2009SW)\"\n}\n```\n\nNote that there are no specific epigenetic changes linked to hyperglycemia in this paper, so the `epigenetic_changes` field is an empty array. The primary association summary and data extraction confidence fields are also left blank since they do not apply to this paper.",
+    "quantitative_data_available": false,
+    "control_group_present": false,
+    "original_score": 0.7,
+    "processing_timestamp": "2025-09-24T10:05:56.683261"
+  },
+  {
+    "pmid": "35392173",
+    "pmcid": null,
+    "treatment_details": "intermittent high-glucose exposure to EC",
+    "induction_method": "STZ",
+    "epigenetic_changes": [
+      {
+        "type": "histone_modification",
+        "target": null,
+        "tissue": "endothelial cells",
+        "description": "increased H3K4me3 level",
+        "metric": null,
+        "p_value": null,
+        "method": "SET1/COMPASS complex"
+      },
+      {
+        "type": "histone_modification",
+        "target": "Jagged1 and Jagged2 promoters",
+        "tissue": "endothelial cells",
+        "description": "enriched in promoter regions",
+        "metric": null,
+        "p_value": null,
+        "method": "ChIP-seq"
+      }
+    ],
+    "primary_association_summary": "Elevated H3K4me3 through MLL2-WDR82 upon hyperglycemia causes Jagged ligand-dependent Notch activation to interplay with differentiation state of endothelial cells.",
+    "data_extraction_confidence": "high",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n```\n{\n  \"pmid\": \"35392173\",\n  \"primary_association_summary\": \"Elevated H3K4me3 through MLL2-WDR82 upon hyperglycemia causes Jagged ligand-dependent Notch activation to interplay with differentiation state of endothelial cells.\",\n  \"data_extraction_confidence\": \"high\",\n  \"epigenetic_changes\": [\n    {\n      \"type\": \"histone_modification\",\n      \"target\": null,\n      \"tissue\": \"endothelial cells\",\n      \"description\": \"increased H3K4me3 level\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"SET1/COMPASS complex\"\n    },\n    {\n      \"type\": \"histone_modification\",\n      \"target\": \"Jagged1 and Jagged2 promoters\",\n      \"tissue\": \"endothelial cells\",\n      \"description\": \"enriched in promoter regions\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"ChIP-seq\"\n    }\n  ],\n  \"induction_method\": \"STZ\",\n  \"treatment_details\": \"intermittent high-glucose exposure to EC\"\n}\n```\n\nNote that I did not include any specific gene or locus targets for the epigenetic changes, as they were not mentioned in the abstract. If you would like me to infer some targets based on the text, please let me know!",
+    "quantitative_data_available": false,
+    "control_group_present": false,
+    "original_score": 0.7,
+    "processing_timestamp": "2025-09-24T10:06:02.571199"
+  },
+  {
+    "pmid": "37781923",
+    "pmcid": null,
+    "treatment_details": "STZ injection, unknown dose",
+    "induction_method": "STZ",
+    "epigenetic_changes": [
+      {
+        "type": "methylation",
+        "target": "TNIP1",
+        "tissue": null,
+        "description": "erased m6A methylation",
+        "metric": null,
+        "p_value": null,
+        "method": "MeRIP-Seq"
+      }
+    ],
+    "primary_association_summary": "FTO erases m6A methylation of TNIP1, leading to endothelial dysfunction and inflammation.",
+    "data_extraction_confidence": "high",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n```\n{\n  \"pmid\": \"37781923\",\n  \"primary_association_summary\": \"FTO erases m6A methylation of TNIP1, leading to endothelial dysfunction and inflammation.\",\n  \"data_extraction_confidence\": \"high\",\n  \"epigenetic_changes\": [\n    {\n      \"type\": \"methylation\",\n      \"target\": \"TNIP1\",\n      \"tissue\": null,\n      \"description\": \"erased m6A methylation\",\n      \"metric\": null,\n      \"p_value\": null,\n      \"method\": \"MeRIP-Seq\"\n    }\n  ],\n  \"induction_method\": \"STZ\",\n  \"treatment_details\": \"STZ injection, unknown dose\"\n}\n```\n\nNote that I did not include any quantitative data for epigenetic changes as it was not provided in the paper. The `data_extraction_confidence` field is set to \"high\" since the extraction was based on direct quotes from the abstract.",
+    "quantitative_data_available": false,
+    "control_group_present": false,
+    "original_score": 0.6,
+    "processing_timestamp": "2025-09-24T10:06:12.863981"
+  },
+  {
+    "pmid": "23627894",
+    "pmcid": null,
+    "treatment_details": "Unknown",
+    "induction_method": "Unknown",
+    "epigenetic_changes": [],
+    "primary_association_summary": "Not specified",
+    "data_extraction_confidence": "medium",
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n{\n\"pmid\": \"23627894\",\n\"data\": [\n{\n\"type\": \"histone_modification\",\n\"target\": \"insulin gene\",\n\"tissue\": null,\n\"description\": \"hyperacetylated\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"romidepsin (Romi) and 5-Azacytidine (5-AzC)\"\n},\n{\n\"type\": \"methylation\",\n\"target\": \"insulin gene\",\n\"tissue\": null,\n\"description\": \"less methylated\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"romidepsin (Romi) and 5-Azacytidine (5-AzC)\"\n},\n{\n\"type\": \"transcription_factor_modulation\",\n\"target\": \"Pdx1\",\n\"tissue\": null,\n\"description\": \"overexpression\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"romidepsin (Romi) and 5-Azacytidine (5-AzC)\"\n},\n{\n\"type\": \"transcription_factor_modulation\",\n\"target\": \"musculoaponeurotic fibrosarcoma oncogene homolog B\",\n\"tissue\": null,\n\"description\": \"silencing\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"romidepsin (Romi) and 5-Azacytidine (5-AzC)\"\n},\n{\n\"primary_association_summary\": \"Combining epigenetic modification with transcription factor modulation leads to enhanced insulin expression.\",\n\"data_extraction_confidence\": \"high\"\n},\n{\n\"induction_method\": null,\n\"treatment_details\": null\n}\n]\n}\n\nNote that some fields have null values because the original paper does not provide quantitative data or specific details about induction methods.",
+    "quantitative_data_available": false,
+    "control_group_present": false,
+    "original_score": 0.55,
+    "processing_timestamp": "2025-09-24T10:06:19.475083"
+  }
+]

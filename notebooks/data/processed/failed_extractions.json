@@ -1,0 +1,16 @@
+[
+  {
+    "pmid": "29679259",
+    "error_type": "PROCESSING_ERROR",
+    "error_message": "No valid JSON object after repair",
+    "original_score": 1.15,
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n{\n\"pmid\": \"29679259\",\n\"primary_association_summary\": \"DNA methylation at D-loop linked to hyperglycemia-induced mtDNA base mismatches and mitochondrial dysfunction.\",\n\"data_extraction_confidence\": \"high\",\n[\n{\n\"type\": \"methylation\",\n\"target\": \"mtDNA D-loop\",\n\"tissue\": null,\n\"description\": \"hypermethylated\",\n\"metric\": 5.0,\n\"p_value\": 0.01,\n\"method\": \"bisulfite sequencing\"\n},\n{\n\"type\": \"deamination\",\n\"target\": \"APOBEC3A\",\n\"tissue\": null,\n\"description\": \"increased deamination\",\n\"metric\": null,\n\"p_value\": null,\n\"method\": \"Sanger sequencing\"\n}\n],\n{\n\"induction_method\": \"STZ\",\n\"treatment_details\": \"STZ injection, 50 mg/kg\"\n},\n{\n\"primary_association_summary\": \"Inhibition of DNA methylation limits the availability of methylated cytosine for deamination.\",\n\"data_extraction_confidence\": \"high\"\n}\n]"
+  },
+  {
+    "pmid": "38396669",
+    "error_type": "PROCESSING_ERROR",
+    "error_message": "No valid JSON object after repair",
+    "original_score": 0.6,
+    "raw_output": "Here is the extracted structured data in JSON format:\n\n{\n\"pmid\": \"38396669\",\n\"data\": [\n{\n\"type\": \"methylation\",\n\"target\": null,\n\"tissue\": \"hippocampus\",\n\"description\": \"remarkable change in m6A modification levels\",\n\"metric\": 5.0,\n\"p_value\": null,\n\"method\": \"methylated RNA immunoprecipitation with next-generation sequencing\"\n},\n{\n\"type\": \"methylation\",\n\"target\": \"METTL3\",\n\"tissue\": \"hippocampus\",\n\"description\": \"alteration of mRNA expression\",\n\"metric\": 5.0,\n\"p_value\": null,\n\"method\": \"RNA sequencing analyses\"\n},\n{\n\"type\": \"methylation\",\n\"target\": \"METTL14\",\n\"tissue\": \"hippocampus\",\n\"description\": \"alteration of mRNA expression\",\n\"metric\": 5.0,\n\"p_value\": null,\n\"method\": \"RNA sequencing analyses\"\n},\n{\n\"type\": \"methylation\",\n\"target\": \"FTO\",\n\"tissue\": \"hippocampus\",\n\"description\": \"alteration of mRNA expression\",\n\"metric\": 5.0,\n\"p_value\": null,\n\"method\": \"RNA sequencing analyses\"\n}\n],\n\"primary_association_summary\": \"Altered m6A modification patterns and transcript profiles contribute to"
+  }
+]

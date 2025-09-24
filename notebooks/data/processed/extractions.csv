@@ -1,36 +1,34 @@
-pmid,pmcid,treatment_details,induction_method,primary_association_summary,data_extraction_confidence,quantitative_data_available,control_group_present,original_score,processing_timestamp,num_epigenetic_changes,num_physiological_measurements
-31655976,,Unknown,Unknown,Hypermethylation of CpG site 6 on PDK4 promoter in blood samples linked to hyperglycemia,high,True,True,1.5499999999999998,2025-09-16T15:13:36.487728,1,0
-36138280,,Unknown,Unknown,Hypermethylation of DNA in neurons linked to reduced dendritic arborization and neuroinflammation in the hippocampus of diabetic mice model.,high,True,True,1.45,2025-09-16T15:14:09.219696,1,0
-36657536,,Unknown,Unknown,Hypermethylation of TET2 in the brain linked to hyperglycemia,high,False,True,1.2999999999999998,2025-09-16T15:14:21.510995,0,0
-36039894,,Unknown,Unknown,Hypermethylation of Pax3 in pancreas linked to hyperglycemia,high,False,True,1.2999999999999998,2025-09-16T15:14:26.299894,1,0
-37598859,,Unknown,Unknown,Reduced histone acetylation in the cortex and hippocampus of Type 1 and 2 diabetic mice linked to cognitive dysfunction.,high,False,True,1.25,2025-09-16T15:14:34.099890,0,0
-40716745,,Unknown,Unknown,"Hypermethylation of IFITM1 and ISG15-classical interferon-responsive genes linked to hyperglycemia in endothelial cells, while IFNγ-inducible chemokines CXCL9 and CXCL10 were positively regulated by TET2.",high,True,False,1.2,2025-09-16T15:14:41.141917,2,0
-29679259,,Unknown,Unknown,Hypermethylation of mtDNA D-loop linked to increased base mismatches and mitochondrial dysfunction in diabetic retinopathy.,high,False,False,1.15,2025-09-16T15:14:47.311767,1,0
-38453938,,Unknown,Unknown,Hypermethylation of GPER promoter in gastrointestinal smooth muscles linked to hyperglycemia,high,True,False,1.15,2025-09-16T15:14:55.210212,2,0
-34092241,,Unknown,Unknown,Hypermethylation of unspecified genes in pancreas linked to hyperglycemia,high,True,False,1.1,2025-09-16T15:15:02.693187,1,0
-29801514,,Unknown,Unknown,Hypermethylation of Pdx1 in pancreas linked to hyperglycemia,high,False,False,1.1,2025-09-16T15:15:10.932916,2,0
-30522793,,Unknown,Unknown,Hypermethylation of Agap2 in pancreas linked to hyperglycemia,high,True,False,1.1,2025-09-16T15:15:18.756893,1,0
-30759346,,Unknown,Unknown,"Hypermethylation of Ucp1, Cox5b, and Elovl3 in brown adipose tissue linked to hyperglycemia",high,True,False,1.05,2025-09-16T15:15:30.943365,3,0
-22447856,,Unknown,Unknown,Hypermethylation of Igf2 and H19 in pancreatic islets linked to impaired glucose tolerance,high,True,True,1.0499999999999998,2025-09-16T15:15:37.899043,2,0
-25818200,,Unknown,Unknown,"Hypermethylation of hepatic IAP linked to hyperglycemia in A(vy) mice, particularly on the AIN diet.",high,True,False,1.0,2025-09-16T15:15:48.273947,1,0
-22403242,,Unknown,Unknown,Hypermethylation of H3K4 linked to hyperglycemia in vascular endothelial cells.,high,True,False,1.0,2025-09-16T15:15:54.610835,1,0
-34480538,,Unknown,Unknown,Hypermethylation of Dpp-4 promoter in mice linked to hyperglycemia,high,False,False,1.0,2025-09-16T15:16:01.650828,1,0
-38159883,,Unknown,Unknown,"Hypermethylation of genes involved in inflammation and type 2 diabetes, and altered miRNA expression in the hypothalamus linked to hyperglycemia in male offspring exposed to maternal Western diet during pregnancy.",high,False,False,0.95,2025-09-16T15:16:09.722362,2,0
-24717514,,Unknown,Unknown,Hypermethylation of Nnmt in white adipose tissue linked to obesity and diabetes.,high,False,True,0.95,2025-09-16T15:16:17.258493,1,0
-40373797,,Unknown,Unknown,"Hypermethylation of DNMT genes in offspring brain linked to hyperglycemia, with sex-specific effects.",high,True,True,0.95,2025-09-16T15:16:24.520294,1,0
-31920981,,Unknown,Unknown,Hypermethylation of Irs2 and Map2k4 genes in the offspring liver linked to hyperglycemia and insulin resistance,high,False,True,0.95,2025-09-16T15:16:32.730499,0,0
-27184529,,Unknown,Unknown,Hypermethylation of miR-449a in skeletal muscle linked to hyperglycemia,high,False,False,0.95,2025-09-16T15:16:38.840226,1,0
-39922487,,Unknown,Unknown,Hypermethylation of histone H3 at arginine residues H3R17 and H3R26 linked to hyperglycemia,high,True,False,0.95,2025-09-16T15:16:46.625683,1,0
-37429525,,Unknown,Unknown,Hypermethylation of HAMP in liver predicts the development of type 2 diabetes.,high,True,False,0.95,2025-09-16T15:16:55.196114,1,0
-38788910,,Unknown,Unknown,Hypermethylation of Fasn promoter and proximal coding region in inguinal white adipose tissue (iWAT) linked to increased expression of Fasn.,high,False,True,0.95,2025-09-16T15:17:03.354751,1,0
-28124145,,Unknown,Unknown,Hypermethylation of MMP-9 promoter in retinal endothelial cells and retina of diabetic mice linked to hyperglycemia,high,False,False,0.8999999999999999,2025-09-16T15:17:12.930005,0,0
-28368536,,Unknown,Unknown,"Hypermethylation of H3 lysine 27 and reduction in H3 lysine 9 acetylation linked to hyperglycemia, with increased expression of Nexilin (NEXN), CREM, and ADRA2.",high,False,False,0.8500000000000001,2025-09-16T15:17:22.798379,5,0
-20067909,,Unknown,Unknown,"Renal histone H3K9 and H3K23 acetylation, H3K4 dimethylation and phosphorylation at serine 10 linked to hyperglycemia in diabetic nephropathy",high,False,False,0.85,2025-09-16T15:17:34.929695,4,0
-25666660,,Unknown,Unknown,Hypermethylation and increased dimethylation of histone H3 in liver associated with type 2 diabetes mellitus.,high,False,False,0.85,2025-09-16T15:17:46.733996,0,0
-34410626,,Unknown,Unknown,'Hypermethylation of Pdx1 in pancreas linked to hyperglycemia',high,False,False,0.75,2025-09-16T15:17:56.452367,0,0
-20075197,,Unknown,Unknown,"Hypermethylation of cardiac histone H3 linked to increased acetylation, dimethylation, and phosphorylation, and the induction of cardiomyopathy-related genes in type 2 diabetes.",high,False,True,0.75,2025-09-16T15:18:02.448349,1,0
-38591127,,Unknown,Unknown,Hypermethylation of SCAP linked to hyperglycemia and exacerbated inflammation and lipid accumulation.,high,False,False,0.7,2025-09-16T15:18:08.188195,1,0
-35392173,,Unknown,Unknown,Hypermethylation of H3K4me3 in endothelial cells linked to hyperglycemia,high,False,False,0.7,2025-09-16T15:18:22.517977,0,0
-38396669,,Unknown,Unknown,Hypermethylation of mRNA in hippocampus linked to cognitive dysfunction in high-fat induced diabetic mice.,high,False,False,0.6,2025-09-16T15:18:27.759043,1,0
-37781923,,Unknown,Unknown,Hypermethylation of Tnip1 in endothelial cells linked to hyperglycemia and vascular endothelial dysfunction,high,False,False,0.6,2025-09-16T15:18:35.655355,2,0
-23627894,,Unknown,Unknown,Hypermethylation of insulin gene DNA linked to increased insulin gene expression in islet cells.,high,False,False,0.55,2025-09-16T15:18:45.675167,2,0
+pmid,pmcid,treatment_details,induction_method,primary_association_summary,data_extraction_confidence,quantitative_data_available,control_group_present,original_score,processing_timestamp,num_epigenetic_changes
+31655976,,"STZ injection, unknown dose",STZ,Aberrant PDK4 Promoter Methylation Preceding Hyperglycemia in a Mouse Model,high,False,True,1.5499999999999998,2025-09-24T10:03:16.554263,0
+36138280,,Unknown,Unknown,Epigenetic dysregulation and hyper-methylation in the hippocampus of diabetic mice model linked to diabetes-induced neuroepigenetic changes.,medium,False,True,1.45,2025-09-24T10:03:20.652603,0
+36657536,,high-fat diet-induced diabetic mice,HFD,"DP prevents neuronal apoptosis by regulating TET2 function through improving phosphorylate AMPK and mitochondrial function, thus remodeling DNA epigenetics profile of mice brain.",high,False,True,1.2999999999999998,2025-09-24T10:03:25.455111,1
+36039894,,Unknown,Unknown,Combination of folic acid and n-3 polyunsaturated fatty acids attenuates diabetes-induced hypermethylation of Pax3.,medium,False,True,1.2999999999999998,2025-09-24T10:03:28.651096,1
+37598859,,"STZ injection, unknown dose/kg",STZ,Disruption of histone acetylation homeostasis triggers cognitive dysfunction in experimental diabetes.,high,False,True,1.25,2025-09-24T10:03:34.270890,2
+40716745,,"STZ injection, 50 mg/kg",STZ,"Endothelial TET2 loss leads to transcriptional dysregulation of interferon-regulated genes, partly through altered DNA methylation.",high,False,False,1.2,2025-09-24T10:03:41.482584,3
+38453938,,,db/db,"T2D impairs gut GPER expression, and epigenetic sex-specific mechanisms matter in the downregulation.",medium,False,False,1.15,2025-09-24T10:03:51.093621,0
+34092241,,,Unknown,,low,False,False,1.1,2025-09-24T10:03:54.947778,1
+29801514,,nondiabetic F1- and F2-gestational diabetes mellitus (GDM) male mice as founders,intrauterine_hyperglycemia,Intrauterine hyperglycemia exposure results in intergenerational inheritance via DNA methylation reprogramming on F1 PGCs.,high,False,False,1.1,2025-09-24T10:03:59.673466,1
+30522793,,"STZ injection, 50 mg/kg",STZ,"Intrauterine hyperglycemia induces dyslipidemia, insulin resistance, and glucose intolerance, accompanied by altered DNA methylation patterns in pancreas.",high,False,False,1.1,2025-09-24T10:04:11.750199,10
+30759346,,Unknown,Unknown,Not specified,medium,False,False,1.05,2025-09-24T10:04:17.523615,0
+22447856,,Gestational diabetes mellitus (GDM) in mice,intrauterine hyperglycemia,Transgenerational glucose intolerance linked to epigenetic alterations in mouse islet induced by intrauterine hyperglycemia.,high,False,True,1.0499999999999998,2025-09-24T10:04:21.900645,0
+25818200,,Unknown,Unknown,Post-weaning diet influences IAP methylation patterns in liver tissue.,medium,False,False,1.0,2025-09-24T10:04:25.594240,0
+22403242,,Transient hyperglycemia regulates the expression of proinflammatory genes,STZ,"The response to hyperglycemia in vascular endothelial cells involves the H3K4 methyltransferase, Set7.",high,False,False,1.0,2025-09-24T10:04:30.925759,0
+34480538,,"Transient dexamethasone treatment, followed by nicotinamide mononucleotide treatment to reverse histone hyperacetylation",dexamethasone,Histone acetylation of Dpp-4 promoter region linked to prolonged hyperglycemia,high,False,False,1.0,2025-09-24T10:04:35.737056,1
+38159883,,C57BL/6J dams fed HCD for 1 month prior to mating with regular diet sires and kept on the same diet throughout pregnancy and lactation.,HCD,Maternal Western diet programs cardiometabolic dysfunction and hypothalamic inflammation via epigenetic mechanisms predominantly in the male offspring.,high,False,False,0.95,2025-09-24T10:04:41.471859,2
+24717514,,diet-induced obesity,HFD,,low,False,True,0.95,2025-09-24T10:04:46.765593,2
+40373797,,Unknown,Unknown,Not specified,medium,False,True,0.95,2025-09-24T10:04:53.343030,0
+31920981,,"Maternal high-fat diet for 4 weeks before mating and throughout gestation and lactation, followed by pups consuming a high-fat or control diet for 5 weeks.",HFD,Maternal high-fat diet induces DNA methylation changes that contribute to glucose intolerance in offspring.,high,False,True,0.95,2025-09-24T10:04:58.847620,2
+27184529,,suberoylanilide hydroxamic acid (SAHA) treatment,SAHA,Histone deacetylase inhibition regulates miR-449a levels in skeletal muscle cells.,high,False,False,0.95,2025-09-24T10:05:03.133205,2
+39922487,,metformin-fed mice,metformin treatment,"Metformin inhibits CARM1 and attenuates H3 histone methylation during gluconeogenesis, linking epigenetic regulation to glucose metabolism.",high,False,False,0.95,2025-09-24T10:05:07.530079,0
+37429525,,,STZ,Epigenetic changes in the HAMP gene may be used as an early marker preceding T2D.,high,False,False,0.95,2025-09-24T10:05:12.315493,0
+38788910,,"46% fat diet or control standard diet during pregnancy and lactation, followed by a 46% HFD challenge after puberty for 12 weeks",HFD,Metformin exposure during pregnancy and lactation affects offspring's long-term body weight and adipose tissue mass independent of the maternal metabolic state.,high,False,True,0.95,2025-09-24T10:05:19.265904,5
+28124145,,"diabetes induction, no specific details provided",STZ,"Oxidative stress regulates DNA methylation of MMP-9 promoter region, linked to diabetic retinopathy.",high,False,False,0.8999999999999999,2025-09-24T10:05:24.870731,2
+28368536,,"STZ injection, unknown duration",STZ,High glucose alters epigenetic landscape of cardiac cells.,high,False,False,0.8500000000000001,2025-09-24T10:05:29.203512,2
+20067909,,"uninephrectomy at 6 weeks of age, sham surgery or STZ injection",db/db,"Advanced diabetic nephropathy associated with increased renal H3K9 and H3K23 acetylation, H3K4 dimethylation and H3 phosphorylation at serine 10 that enhance chromatin unfolding and gene expression.",low,False,False,0.85,2025-09-24T10:05:34.572321,2
+25666660,,"exendin-4 injection, 10 μg/kg",STZ,"Liver histone H3K9 and H3K23 acetylation, H3K4 monomethylation, and H3K9 dimethylation may associate with type 2 diabetes development.",high,False,False,0.85,2025-09-24T10:05:40.484179,3
+34410626,,"STZ injection, 50 mg/kg",STZ,T2D progression may be improved by exendin-4 treatment through reversal of global pancreatic histone epigenetic modifications.,medium,False,False,0.75,2025-09-24T10:05:46.041116,0
+20075197,,"uninephrectomy at 6 weeks of age, which accelerates glomerulosclerosis in db/db mice via glomerular hyperfiltration",db/db,"Renal failure increases cardiac histone h3 acetylation, dimethylation, and phosphorylation, leading to cardiomyocyte hypertrophy in type 2 diabetes.",high,False,True,0.75,2025-09-24T10:05:51.963184,2
+38591127,,Western diet and sugar water (WD + SW),db/db,,low,False,False,0.7,2025-09-24T10:05:56.683261,1
+35392173,,intermittent high-glucose exposure to EC,STZ,Elevated H3K4me3 through MLL2-WDR82 upon hyperglycemia causes Jagged ligand-dependent Notch activation to interplay with differentiation state of endothelial cells.,high,False,False,0.7,2025-09-24T10:06:02.571199,2
+37781923,,"STZ injection, unknown dose",STZ,"FTO erases m6A methylation of TNIP1, leading to endothelial dysfunction and inflammation.",high,False,False,0.6,2025-09-24T10:06:12.863981,1
+23627894,,Unknown,Unknown,Not specified,medium,False,False,0.55,2025-09-24T10:06:19.475083,0
